@@ -1,5 +1,26 @@
-# 💫 About Me:
-🙋‍♂️ About Me<br><br>🌱 I’m currently a first-year B.Tech student in Electrical & Electronics Engineering at IIIT Gwalior.<br><br>💻 I work as a Frontend Developer and Data Analyst, focusing on building responsive interfaces and extracting insights from data.<br><br>🚀 I’m actively exploring AI/ML and Data Science to strengthen my problem-solving skills.<br><br>🧠 I code in C/C++ and Python, and work with SQL, Power BI, and Excel for data analysis.<br><br>🏢 I’m an Intern at the Indian Air Force (IAF) and an Open Source Contributor at GSSOC’25.<br><br>🎯 I aim to grow through real-world projects, internships, and meaningful open-source contributions.<br><br>📫 Reach out to me via email for collaboration or opportunities.<br><br>🌐 Get to know more about me through my portfolio website.
+# 💫 About Me
+
+🙋‍♂️ I’m a B.Tech student in Electrical and Electronics Engineering at IIIT Gwalior (ABV-IIITM).
+
+🔧 I’m passionate about **Digital Design, RTL Development, FPGA Design, and Hardware Verification**.
+
+💻 I work with Verilog HDL and SystemVerilog to design and verify digital circuits, including synchronous FIFOs and D Flip-Flops.
+
+🚀 I have hands-on experience with **FPGA design, AES-128 RTL implementation, hardware security, and side-channel power analysis**.
+
+🧪 I’m exploring functional verification, UVM fundamentals, SystemVerilog Assertions (SVA), and pre-silicon verification methodologies.
+
+🛠️ My technical toolkit includes C/C++, Python, Verilog HDL, SystemVerilog, ModelSim, Vivado, Linux/Unix, and ChipWhisperer.
+
+🤖 I also have experience in embedded systems, microcontroller programming, FSM-based design, and hardware-software integration.
+
+🎯 My goal is to build reliable digital systems and strengthen my expertise in RTL design, ASIC/FPGA development, and functional verification through real-world projects and internships.
+
+📂 Check out my repositories to explore my hardware design and verification projects.
+
+📫 Feel free to reach out via email for technical discussions, collaborations, and internship opportunities.
+
+🌐 Connect with me on LinkedIn and explore my work on GitHub.
 
 
 ## 🌐 Socials:
